@@ -7,19 +7,22 @@
 <link rel="preload" href="fonts/saira-semi-condensed-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/saira-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/saira-semi-condensed-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/saira-semi-condensed-500.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/saira-semi-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:'Saira Semi Condensed';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/saira-semi-condensed-300.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Saira Semi Condensed';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/saira-semi-condensed-400.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Saira Semi Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/saira-semi-condensed-500.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Saira Semi Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/saira-semi-condensed-600.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Saira Semi Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/saira-semi-condensed-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Saira Fallback';font-weight:300;src:local('Arial'),local('Liberation Sans'),local('Arimo');size-adjust:87.02%;ascent-override:131.00%;descent-override:50.56%;line-gap-override:0%}
+@font-face{font-family:'Saira Fallback';font-weight:400;src:local('Arial'),local('Liberation Sans'),local('Arimo');size-adjust:87.46%;ascent-override:130.35%;descent-override:50.31%;line-gap-override:0%}
+@font-face{font-family:'Saira Fallback';font-weight:500;src:local('Arial'),local('Liberation Sans'),local('Arimo');size-adjust:87.74%;ascent-override:129.93%;descent-override:50.15%;line-gap-override:0%}
+@font-face{font-family:'Saira Fallback';font-weight:600;src:local('Arial Bold'),local('Liberation Sans Bold'),local('Arimo Bold');size-adjust:83.63%;ascent-override:136.31%;descent-override:52.61%;line-gap-override:0%}
+@font-face{font-family:'Saira Fallback';font-weight:700;src:local('Arial Bold'),local('Liberation Sans Bold'),local('Arimo Bold');size-adjust:84.17%;ascent-override:135.44%;descent-override:52.28%;line-gap-override:0%}
 html{scroll-behavior:smooth}
 #oferta{scroll-margin-top:72px}
 body{margin:0;background:#141A30}
 a{color:#48CF80}a:hover{color:#B9CBFA}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 36px;border-radius:14px;background:#48CF80;color:#0E1428;font:700 17px/1 'Saira Semi Condensed',sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 0 0 6px rgba(72,207,128,.12),0 18px 40px -12px rgba(72,207,128,.55);transition:transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 36px;border-radius:14px;background:#48CF80;color:#0E1428;font:700 17px/1 'Saira Semi Condensed','Saira Fallback',sans-serif;letter-spacing:.02em;text-decoration:none;box-shadow:0 0 0 6px rgba(72,207,128,.12),0 18px 40px -12px rgba(72,207,128,.55);transition:transform .2s}
 .btn:hover{color:#0E1428;transform:translateY(-2px)}
 .grid-bg{background-image:linear-gradient(rgba(133,166,243,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(133,166,243,.07) 1px,transparent 1px);background-size:56px 56px}
 .u{text-decoration:underline;text-decoration-skip-ink:none;text-decoration-color:#48CF80;text-decoration-thickness:2px;text-underline-offset:5px}
@@ -57,7 +60,7 @@ fbq('track','PageView');
 <meta property="og:image" content="https://12-prompts-financeiros.vercel.app/images/og-image.jpg">
 </head>
 <body>
-<div style="font-family: 'Saira Semi Condensed', sans-serif; color: #FBF8F3; background: #141A30; overflow: hidden">
+<div style="font-family: 'Saira Semi Condensed','Saira Fallback',sans-serif; color: #FBF8F3; background: #141A30; overflow: hidden">
 
 <!-- HEADER -->
 <header style="position: sticky; top: 0; z-index: 10; background: rgba(20,26,48,.82); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(133,166,243,.14)">
